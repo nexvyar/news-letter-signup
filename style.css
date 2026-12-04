@@ -168,14 +168,14 @@ li:before{
 .error{
     border: 0.1rem solid hsla(360, 100%, 50%, 1);
     background: hsla(360, 100%, 88%, 1);
-    color: var(hsla(0, 100%, 28%, 1));
+    color: hsla(0, 100%, 28%, 1);
 }
 
 .email-input:focus{
     cursor: pointer;
 }
 
-@media (max-width: 980px) {
+@media (max-width: 61.25rem) {
     body{
         padding: 0;
         background: white;
