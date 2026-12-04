@@ -1,23 +1,25 @@
 # Frontend Mentor - Newsletter sign-up form with success message solution
 
-This is a solution to the [Newsletter sign-up form with success message challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/newsletter-signup-form-with-success-message-3FC1AZbNrv). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is a solution to the [Newsletter sign-up form with success message
+challenge on Frontend
+Mentor](https://www.frontendmentor.io/challenges/newsletter-signup-form-with-success-message-3FC1AZbNrv).
+Frontend Mentor challenges help improve coding skills through realistic
+projects.
 
 ## Table of contents
 
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Screenshot](#screenshot)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
-- [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
-**Note: Delete this note and update the table of contents based on what sections you keep.**
+-   [Overview](#overview)
+    -   [The challenge](#the-challenge)
+    -   [Screenshot](#screenshot)
+    -   [Links](#links)
+-   [My process](#my-process)
+    -   [Built with](#built-with)
+    -   [What I learned](#what-i-learned)
+    -   [Continued development](#continued-development)
+    -   [Useful resources](#useful-resources)
+    -   [AI Collaboration](#ai-collaboration)
+-   [Author](#author)
+-   [Acknowledgments](#acknowledgments)
 
 ## Overview
 
@@ -25,103 +27,156 @@ This is a solution to the [Newsletter sign-up form with success message challeng
 
 Users should be able to:
 
-- Add their email and submit the form
-- See a success message with their email after successfully submitting the form
-- See form validation messages if:
-  - The field is left empty
-  - The email address is not formatted correctly
-- View the optimal layout for the interface depending on their device's screen size
-- See hover and focus states for all interactive elements on the page
+-   Enter an email address and submit the form.
+-   View a success message displaying the submitted email address.
+-   Receive validation feedback when the email field is empty.
+-   Receive validation feedback when the email address has an invalid
+    format.
+-   View an optimized layout across different screen sizes.
+-   Experience hover and focus states on interactive elements.
 
 ### Screenshot
 
 ![](./screenshot.jpg)
 
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
-
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+-   Solution URL: [Sign Up Card Files](https://github.com/nexvyar/news-letter-signup)
+-   Live Site URL: [Sign Up Card Site](https://nexvyar.github.io/news-letter-signup/)
 
 ## My process
 
 ### Built with
 
-- Semantic HTML5 markup
-- CSS custom properties
-- Flexbox
-- CSS Grid
-- Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
-
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+-   Semantic HTML5 markup
+-   CSS custom properties
+-   CSS Flexbox
+-   CSS Grid
+-   Responsive design and media queries
+-   JavaScript
+-   DOM manipulation
+-   JavaScript event listeners
+-   HTML form validation
+-   Mobile-first workflow
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+The project provided practical experience with JavaScript form handling,
+DOM manipulation, responsive layouts, and browser validation behaviour.
 
-To see how you can add code snippets, see below:
+**1. Form submission and event handling**
 
-```html
-<h1>Some HTML code I'm proud of</h1>
+Understanding `preventDefault()` made custom form submission possible
+without triggering the browser's default submission behaviour.
+
+``` js
+form.addEventListener('submit', (event) => {
+    event.preventDefault();
+});
 ```
-```css
-.proud-of-this-css {
-  color: papayawhip;
+
+**2. Email validation**
+
+Working with input validation highlighted the importance of checking
+input values correctly before accessing validation methods.
+
+``` js
+const emailInput = document.querySelector('.email-input');
+
+if (!emailInput.checkValidity()) {
+    // Display custom error message
+} else {
+    // Display success message
 }
 ```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
+
+**3. Custom validation feedback**
+
+Replacing default browser validation messages with custom error messages
+provided greater control over the interface and user experience.
+
+**4. Responsive images**
+
+The `<picture>` element and responsive image sources provided a
+practical approach to displaying different illustrations depending on
+screen size.
+
+``` html
+<picture>
+    <source
+        media="(min-width: 768px)"
+        srcset="assets/images/illustration-sign-up-desktop.svg"
+    >
+    <img
+        src="assets/images/illustration-sign-up-mobile.svg"
+        alt=""
+    >
+</picture>
 ```
 
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
+**5. CSS gradients and interactive states**
 
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+Additional practice with linear gradients, input focus styling, and
+interactive form elements improved understanding of CSS presentation and
+browser behaviour.
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+Future development priorities include:
 
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+-   Improving JavaScript form validation and error handling.
+-   Understanding HTML constraint validation methods in greater depth.
+-   Improving accessibility through appropriate labels, focus
+    indicators, and ARIA attributes where necessary.
+-   Strengthening responsive design techniques using CSS Grid, Flexbox,
+    and container queries.
+-   Writing cleaner JavaScript through reusable functions and better
+    code organization.
+-   Improving form feedback and interactive state management.
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
-
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+-   [MDN - HTML
+    Forms](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms) -
+    Useful reference for understanding form structure, input types, and
+    validation.
+-   [MDN - Constraint
+    Validation](https://developer.mozilla.org/en-US/docs/Web/HTML/Constraint_validation) -
+    Helpful explanation of built-in browser validation and custom
+    validation techniques.
+-   [MDN -
+    Event.preventDefault()](https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault) -
+    Clarified how to control default browser behaviour.
+-   [MDN - Picture
+    Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture) -
+    Useful reference for responsive image handling.
 
 ### AI Collaboration
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
+**Tool used:** ChatGPT
 
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
+AI assistance supported the development process through:
 
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+-   Debugging JavaScript form validation.
+-   Understanding input validation methods such as `checkValidity()`.
+-   Troubleshooting browser-generated validation messages.
+-   Understanding `preventDefault()` and default browser behaviour.
+-   Refining responsive image implementation.
+-   Exploring CSS focus states and gradient styling.
+-   Reviewing implementation approaches and identifying potential
+    improvements.
+
+Practical experimentation and code adjustments reinforced the concepts
+throughout development.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
+-   Frontend Mentor -
+    [@awesomeclarence-byte](https://www.frontendmentor.io/profile/awesomeclarence-byte)
 
 ## Acknowledgments
 
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+-   Frontend Mentor for providing the project challenge and design
+    specifications.
+-   MDN Web Docs for technical documentation and learning resources.
+-   ChatGPT for debugging assistance and technical explanations.
